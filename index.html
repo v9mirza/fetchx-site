@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FetchX — Minimal system info tool</title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #0d1117;
+      color: #c9d1d9;
+      font-family: "JetBrains Mono", monospace;
+    }
+
+    .accent {
+      color: #58a6ff;
+    }
+
+    .card {
+      background-color: #161b22;
+      border: 1px solid #30363d;
+    }
+
+    pre {
+      background-color: #010409;
+      border: 1px solid #30363d;
+      padding: 1rem;
+      color: #c9d1d9;
+    }
+
+    footer {
+      color: #8b949e;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero -->
+  <section class="container py-5">
+    <h1 class="display-4 fw-bold accent">FetchX</h1>
+    <p class="lead mt-3">
+      A minimal, dependency-free system information tool for Linux.
+    </p>
+    <p>
+      Fast. Zero config. No noise.
+    </p>
+  </section>
+
+  <!-- Install -->
+  <section class="container py-4">
+    <div class="card p-4">
+      <h4 class="accent">Install</h4>
+      <pre><code>curl -fsSL https://raw.githubusercontent.com/v9mirza/fetchx/main/install.sh | bash</code></pre>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="container py-4">
+    <h4 class="accent mb-3">Usage</h4>
+    <pre><code>fetchx            # default system snapshot
+fetchx --network  # network info only
+fetchx --full     # full system details</code></pre>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="container py-4">
+    <h4 class="accent mb-3">Philosophy</h4>
+    <p>
+      FetchX exists because many “fetch” tools became frameworks.
+    </p>
+    <ul>
+      <li>No configuration files</li>
+      <li>No themes or plugins</li>
+      <li>No external dependencies</li>
+      <li>Clear, predictable output modes</li>
+    </ul>
+    <p>
+      Just the information you want to see when you open a terminal.
+    </p>
+  </section>
+
+  <!-- Links -->
+  <section class="container py-4">
+    <h4 class="accent mb-3">Links</h4>
+    <ul>
+      <li>
+        GitHub:
+        <a href="https://github.com/v9mirza/fetchx" class="accent" target="_blank">
+          github.com/v9mirza/fetchx
+        </a>
+      </li>
+      <li>
+        Issues / Feedback:
+        <a href="https://github.com/v9mirza/fetchx/issues" class="accent" target="_blank">
+          GitHub Issues
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer class="container py-5 text-center">
+    <small>
+      Built by v9mirza · MIT Licensed
+    </small>
+  </footer>
+
+</body>
+</html>
